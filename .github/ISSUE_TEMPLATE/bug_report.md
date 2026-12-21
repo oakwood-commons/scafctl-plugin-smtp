@@ -1,6 +1,6 @@
 ---
 name: Bug Report
-about: Report a bug to help us improve scafctl-plugin-example
+about: Report a bug to help us improve scafctl-plugin-smtp
 labels: ["bug"]
 ---
 
