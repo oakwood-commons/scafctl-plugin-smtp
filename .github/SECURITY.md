@@ -11,7 +11,7 @@
 **Do NOT open a public GitHub issue for security vulnerabilities.**
 
 Please report security vulnerabilities via
-[GitHub Security Advisories](https://github.com/example/scafctl-plugin-example/security/advisories/new).
+[GitHub Security Advisories](https://github.com/oakwood-commons/scafctl-plugin-smtp/security/advisories/new).
 
 Include:
 
